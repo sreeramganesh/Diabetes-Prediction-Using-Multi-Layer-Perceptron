@@ -1,0 +1,64 @@
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Model training temporary files
+*.h5.tmp
+*.keras.tmp
+
+# TensorFlow logs
+logs/
+tensorboard_logs/
+
+# Streamlit cache
+.streamlit/secrets.toml
+
+# Python distribution files
+build/
+dist/
+*.egg-info/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Keep project dataset and trained model files tracked
+!data/
+!data/Diabetes_prediction.csv
+!models/
+!models/*.keras
+!models/*.joblib
+!models/model_metadata.json
